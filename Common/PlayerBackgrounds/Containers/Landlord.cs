@@ -43,7 +43,7 @@ internal class Landlord : PlayerBackgroundContainer
                 new Modifiers.Dither(0.1f), new Actions.PlaceTile(TileID.Cobweb)));
             WorldUtils.Gen(origin, new ModShapes.InnerOutline(data), Actions.Chain(new Actions.ClearTile(), new Actions.ClearWall(), new Actions.PlaceTile(TileID.WoodBlock), 
                 new Modifiers.Dither(0.5f), new Actions.ClearTile(), new Actions.PlaceTile(TileID.Stone), new Modifiers.Dither(0.3f), new Actions.ClearTile(), 
-                new Actions.PlaceTile(TileID.Dirt), new Modifiers.Dither(0.1f), new Actions.ClearTile(), new Modifiers.Dither(0.5f), new Actions.PlaceTile(TileID.PoopBlock)));
+                new Actions.PlaceTile(TileID.Dirt), new Modifiers.Dither(0.1f), new Actions.ClearTile(), new Modifiers.Dither(0.25f), new Actions.PlaceTile(TileID.PoopBlock)));
         }));
     }
 }
