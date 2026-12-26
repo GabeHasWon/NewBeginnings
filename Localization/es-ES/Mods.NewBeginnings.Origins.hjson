@@ -254,3 +254,23 @@ Lycanthrope: {
 		No puedes usar monturas, ganchos, la mayoría de objetos de movimiento (como alas o botas) ni destransformarte.
 		'''
 }
+
+Warper: {
+	// DisplayName: Warper
+	// Flavor: A long-failed science experiment led to a persistent spacial oddity.
+	/* Description:
+		'''
+		Starts with all iron tools and some torches.
+		Your spawn point changes every time you respawn.
+		''' */
+}
+
+Landlord: {
+	// DisplayName: Landlord
+	// Flavor: Raising rent to account for higher dirt prices.
+	/* Description:
+		'''
+		You start in a garish little box house with your best friend, the Tax Collector.
+		Most stats reduced slightly.
+		''' */
+}

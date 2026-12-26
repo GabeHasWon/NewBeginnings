@@ -254,3 +254,23 @@ Lycanthrope: {
 		你无法使用坐骑、钩爪、大多数移动类物品（例如翅膀和鞋子）或解除转化。
 		'''
 }
+
+Warper: {
+	// DisplayName: Warper
+	// Flavor: A long-failed science experiment led to a persistent spacial oddity.
+	/* Description:
+		'''
+		Starts with all iron tools and some torches.
+		Your spawn point changes every time you respawn.
+		''' */
+}
+
+Landlord: {
+	// DisplayName: Landlord
+	// Flavor: Raising rent to account for higher dirt prices.
+	/* Description:
+		'''
+		You start in a garish little box house with your best friend, the Tax Collector.
+		Most stats reduced slightly.
+		''' */
+}

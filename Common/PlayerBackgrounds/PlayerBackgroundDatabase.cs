@@ -85,9 +85,11 @@ internal static class PlayerBackgroundDatabase
         AddNewBG("Alternate", "Alternate", null, new MiscData(sword: ItemID.TinShortsword, pick: ItemID.TinPickaxe, axe: ItemID.TinAxe), new DelegateData(() => UnlockabilitySystem.UnlockSaveData.Unlocked("Beginner")));
 
         playerBackgroundDatas.Add(new Accursed());
-        playerBackgroundDatas.Add(new ReallyConfused());
+        // playerBackgroundDatas.Add(new ReallyConfused()); - This origin sucks
         playerBackgroundDatas.Add(new Inevitable());
         playerBackgroundDatas.Add(new Lycanthrope());
+        playerBackgroundDatas.Add(new Warper());
+        playerBackgroundDatas.Add(new Landlord());
 
         foreach (var action in OriginCalls._delayedFuncs)
             action();
