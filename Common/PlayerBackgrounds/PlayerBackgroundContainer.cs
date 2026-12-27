@@ -1,4 +1,5 @@
-﻿using System;
+﻿using NewBeginnings.Common.PlayerBackgrounds.Containers;
+using System;
 using System.Collections.Generic;
 using Terraria;
 using Terraria.DataStructures;
@@ -7,7 +8,7 @@ using Terraria.WorldBuilding;
 namespace NewBeginnings.Common.PlayerBackgrounds;
 
 /// <summary>
-/// Wrapper class for backgrounds that merit their own file entirely, such as the Slayer with its long worldgen code.<br/>
+/// Wrapper class for backgrounds that merit their own file entirely, such as the <see cref="Slayer"/> with its long worldgen code.<br/>
 /// Use this sparingly, and only for large backgrounds that merit it.
 /// </summary>
 internal abstract class PlayerBackgroundContainer

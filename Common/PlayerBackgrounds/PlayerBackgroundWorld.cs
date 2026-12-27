@@ -14,7 +14,7 @@ internal class PlayerBackgroundWorld : ModSystem
 {
     public override void ModifyWorldGenTasks(List<GenPass> tasks, ref double totalWeight)
     {
-        if (Main.LocalPlayer.GetModPlayer<PlayerBackgroundPlayer>().HasBG()) //Adds an origin's specific worldgen info
+        if (Main.LocalPlayer.GetModPlayer<PlayerBackgroundPlayer>().HasAnyBackground()) //Adds an origin's specific worldgen info
         {
             var data = Main.LocalPlayer.GetModPlayer<PlayerBackgroundPlayer>().BackgroundData;
             data.Delegates.ModifyWorldGenTasks(tasks);
@@ -47,7 +47,7 @@ internal class PlayerBackgroundWorld : ModSystem
 
     public override void PostWorldGen()
     {
-        if (Main.LocalPlayer.GetModPlayer<PlayerBackgroundPlayer>().HasBG() && NPC.AnyNPCs(NPCID.Guide)) //Replaces guide if necessary
+        if (Main.LocalPlayer.GetModPlayer<PlayerBackgroundPlayer>().HasAnyBackground() && NPC.AnyNPCs(NPCID.Guide)) //Replaces guide if necessary
         {
             var data = Main.LocalPlayer.GetModPlayer<PlayerBackgroundPlayer>().BackgroundData;
             if (data.Misc.SpecialFirstNPCType != -1)

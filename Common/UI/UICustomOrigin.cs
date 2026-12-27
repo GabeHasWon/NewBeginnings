@@ -1,16 +1,15 @@
 ﻿using Microsoft.Xna.Framework;
+using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
 using NewBeginnings.Common.PlayerBackgrounds;
 using NewBeginnings.Common.PlayerBackgrounds.Containers;
-using System;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria;
 using Terraria.GameContent.UI.Elements;
-using Terraria.GameInput;
 using Terraria.ID;
-using Terraria.Initializers;
 using Terraria.Localization;
+using Terraria.ModLoader;
 using Terraria.ModLoader.UI;
 using Terraria.UI;
 
@@ -175,6 +174,18 @@ internal class UICustomOrigin : UIState
         hotbarPanel.Append(new UIText(Localize("Inv")) { Top = StyleDimension.FromPixels(-20) });
 
         panel.Append(hotbarPanel);
+
+        var button = new UIImageButton(ModContent.Request<Texture2D>("NewBeginnings/Assets/Textures/UI/CountAsIcon"))
+        {
+            Width = StyleDimension.FromPixels(48),
+            Height = StyleDimension.FromPixels(48),
+            Left = StyleDimension.FromPixels(584),
+            VAlign = 1f,
+        };
+
+        button.OnLeftClick += (_, _) => Main.MenuUI.SetState(new UICountsAs(_player.GetModPlayer<PlayerBackgroundPlayer>().countAs, () => Main.MenuUI.SetState(this)));
+
+        panel.Append(button);
 
         _hotbarList = new UIList()
         {

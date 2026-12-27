@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using Terraria;
 using Terraria.GameContent.Generation;
 using Terraria.ID;
+using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.WorldBuilding;
 
@@ -22,13 +23,14 @@ internal class Landlord : PlayerBackgroundContainer
                 Player.statLifeMax2 = (int)(Player.statLifeMax2 * 0.9f);
                 Player.statManaMax2 = (int)(Player.statManaMax2 * 0.9f);
                 Player.statDefense -= 5;
+                Player.blockRange--;
             }
         }
     }
 
     public override string LanguageKey => "Mods.NewBeginnings.Origins.Landlord";
     public override (int type, int stack)[] Inventory => [(ItemID.GoldCoin, 5)];
-    public override MiscData Misc => new(100, 20, NPCID.TaxCollector, stars: 4);
+    public override MiscData Misc => new(100, 20, NPCID.TaxCollector, stars: 4, special: Language.GetText(LanguageKey + ".Special"));
 
     public override void ModifyWorldGenTasks(List<GenPass> list)
     {

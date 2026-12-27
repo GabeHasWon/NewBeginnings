@@ -203,6 +203,7 @@ Alternate: {
 Accursed: {
 	DisplayName: Maldito
 	Flavor: Empiezas con el modo difícil activado. ¡Buena suerte!
+	// Special: Worlds created by you will start in Hardmode.
 	Description:
 		'''
 		Empiezas con herramientas de oro, la Dríada en lugar del Guía y una armadura de madera perlada, en modo difícil.
@@ -237,6 +238,7 @@ Custom: {
 Inevitable: {
 	DisplayName: Inevitable
 	Flavor: Maldito a desaparecer, para siempre.
+	// Special: A snail always follows you, and touching it kills you instantly.
 	Description:
 		'''
 		Empiezas con equipamiento dorado completo, armadura dorada, 300 de salud, 100 de maná, +1 a todo el daño fijo y +10 % a todo el daño.
@@ -248,6 +250,7 @@ Inevitable: {
 Lycanthrope: {
 	DisplayName: Licántropo
 	Flavor: Una maldición ancestral cambia tu forma. La luna te llama.
+	// Special: You will always be a wolf, and cannot use mounts, grapples or most movement items.
 	Description:
 		'''
 		Empiezas con más vida máxima, herramientas de plata, una espada ancha de plata y un amuleto de luna... como lobo.
@@ -258,6 +261,7 @@ Lycanthrope: {
 Warper: {
 	// DisplayName: Warper
 	// Flavor: A long-failed science experiment led to a persistent spacial oddity.
+	// Special: You will respawn in a different location every death.
 	/* Description:
 		'''
 		Starts with all iron tools and some torches.
@@ -268,9 +272,16 @@ Warper: {
 Landlord: {
 	// DisplayName: Landlord
 	// Flavor: Raising rent to account for higher dirt prices.
+	// Special: You will be slightly weaker in every way.
 	/* Description:
 		'''
 		You start in a garish little box house with your best friend, the Tax Collector.
 		Most stats reduced slightly.
 		''' */
+}
+
+Mimic: {
+	// DisplayName: Mimic
+	// Flavor: Trained by the best fake chests in all of Terraria.
+	// Description: A normal start, but you can select other origin's special effects to mimic...and some torches, just in case.
 }

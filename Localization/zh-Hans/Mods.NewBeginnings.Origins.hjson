@@ -203,6 +203,7 @@ Alternate: {
 Accursed: {
 	DisplayName: 被诅咒者
 	Flavor: 直接以困难模式开始，祝你好运！
+	// Special: Worlds created by you will start in Hardmode.
 	Description:
 		'''
 		以一套金工具和珍珠木盔甲开始、树妖将替代向导作为初始NPC。并且初始将直接进入困难模式。
@@ -237,6 +238,7 @@ Custom: {
 Inevitable: {
 	DisplayName: 蜗牛挑战
 	Flavor: 如果有一只蜗牛追杀你，你干不干？
+	// Special: A snail always follows you, and touching it kills you instantly.
 	Description:
 		'''
 		开局就拥有全套金装备，金工具，300生命值，100魔力值，并增加1点的固定伤害和10%的伤害。
@@ -248,6 +250,7 @@ Inevitable: {
 Lycanthrope: {
 	DisplayName: 狼人
 	Flavor: 古老的诅咒会改变你的形态。月亮在召唤。
+	// Special: You will always be a wolf, and cannot use mounts, grapples or most movement items.
 	Description:
 		'''
 		以更高的最大生命值、银工具、一把银阔剑和一个月光护身符……作为一只狼开始。
@@ -258,6 +261,7 @@ Lycanthrope: {
 Warper: {
 	// DisplayName: Warper
 	// Flavor: A long-failed science experiment led to a persistent spacial oddity.
+	// Special: You will respawn in a different location every death.
 	/* Description:
 		'''
 		Starts with all iron tools and some torches.
@@ -268,9 +272,16 @@ Warper: {
 Landlord: {
 	// DisplayName: Landlord
 	// Flavor: Raising rent to account for higher dirt prices.
+	// Special: You will be slightly weaker in every way.
 	/* Description:
 		'''
 		You start in a garish little box house with your best friend, the Tax Collector.
 		Most stats reduced slightly.
 		''' */
+}
+
+Mimic: {
+	// DisplayName: Mimic
+	// Flavor: Trained by the best fake chests in all of Terraria.
+	// Description: A normal start, but you can select other origin's special effects to mimic...and some torches, just in case.
 }

@@ -1,5 +1,6 @@
 ﻿using Terraria;
 using Terraria.ID;
+using Terraria.Localization;
 using Terraria.ModLoader;
 
 namespace NewBeginnings.Common.PlayerBackgrounds.Containers;
@@ -70,7 +71,7 @@ internal class Lycanthrope : PlayerBackgroundContainer
 
     public override string LanguageKey => "Mods.NewBeginnings.Origins.Lycanthrope";
 
-    public override MiscData Misc => new(150, 20, -1, ItemID.SilverBroadsword, ItemID.SilverPickaxe, ItemID.SilverAxe, 10, 4);
+    public override MiscData Misc => new(150, 20, -1, ItemID.SilverBroadsword, ItemID.SilverPickaxe, ItemID.SilverAxe, 10, 4, special: Language.GetText(LanguageKey + ".Special"));
     public override EquipData Equip => EquipData.SingleAcc(ItemID.MoonCharm);
 
     public override void ModifyPlayerCreation(Player player) => player.miscEquips[3] = new Item(ItemID.WolfMountItem);

@@ -2,6 +2,7 @@
 using Terraria;
 using Terraria.DataStructures;
 using Terraria.ID;
+using Terraria.Localization;
 using Terraria.ModLoader;
 
 namespace NewBeginnings.Common.PlayerBackgrounds.Containers;
@@ -23,7 +24,7 @@ internal class Warper : PlayerBackgroundContainer
     }
 
     public override string LanguageKey => "Mods.NewBeginnings.Origins.Warper";
-    public override MiscData Misc => new(100, 20, -1, ItemID.IronBroadsword, ItemID.IronPickaxe, ItemID.IronAxe, stars: 4);
+    public override MiscData Misc => new(100, 20, -1, ItemID.IronBroadsword, ItemID.IronPickaxe, ItemID.IronAxe, stars: 4, special: Language.GetText(LanguageKey + ".Special"));
     public override (int type, int stack)[] Inventory => [(ItemID.Torch, 25)];
 
     public override bool HasSpecialSpawn() => true;

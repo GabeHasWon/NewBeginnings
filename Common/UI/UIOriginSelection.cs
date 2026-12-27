@@ -52,6 +52,7 @@ internal class UIOriginSelection : UIState
     private Action? _resetOriginsAction = null!;
     private int _lastType = 0;
     private string _lastTypeValue = "";
+    private UIImageButton? _mimicButton = null;
 
     private static float BaseHeight => 554f / 1017 * Main.screenHeight;
 
@@ -296,6 +297,8 @@ internal class UIOriginSelection : UIState
         _itemContainer = new();
         SetItemList(bgData, true);
         list.Add(_itemContainer);
+
+        OnSwitchEvents(bgData);
     }
 
     private float SetItemList(PlayerBackgroundData data, bool resetItemContainer = false)
@@ -479,7 +482,7 @@ internal class UIOriginSelection : UIState
             {
                 var bgData = _player.GetModPlayer<PlayerBackgroundPlayer>().BackgroundData;
 
-                if (!_player.GetModPlayer<PlayerBackgroundPlayer>().HasBG() || bgData.Name != item.Name)
+                if (!_player.GetModPlayer<PlayerBackgroundPlayer>().HasAnyBackground() || bgData.Name != item.Name)
                 {
                     if (bgData.Identifier == "Custom")
                         bgData = Custom.GetCustomBackground(_player, true);
@@ -545,7 +548,7 @@ internal class UIOriginSelection : UIState
             textSize = 0.9f;
         }
 
-        UIText bgName = new(Language.GetTextValue("Mods.NewBeginnings.Origins.Custom.DisplayName"), textSize) //Background's name
+        UIText bgName = new(Language.GetTextValue("Mods.NewBeginnings.Origins.Custom.DisplayName"), textSize) // Background's name
         {
             HAlign = 0f,
             VAlign = 0.5f,
@@ -567,14 +570,16 @@ internal class UIOriginSelection : UIState
 
     private PlayerBackgroundData BackgroundButtonClick(UIList allBGButtons, PlayerBackgroundData item, UIColoredImageButton currentBGButton)
     {
-        PlayerBackgroundData useData = item.Identifier == "Random" ? GetValidRandomOrigin() : item; //Hardcoding for random, sucks but eh
-        _descFlavour.SetText(item.Identifier != "Random" ? useData.Flavour : item.Flavour); //Changes the UIText's value to use the bg's description
-        _descText.SetText(item.Identifier != "Random" ? useData.Description : item.Description); //Changes the UIText's value to use the bg's description
+        PlayerBackgroundData useData = item.Identifier == "Random" ? GetValidRandomOrigin() : item; // Hardcoding for random, sucks but eh
+        _descFlavour.SetText(item.Identifier != "Random" ? useData.Flavour : item.Flavour); // Changes the UIText's value to use the bg's description
+        _descText.SetText(item.Identifier != "Random" ? useData.Description : item.Description); // Changes the UIText's value to use the bg's description
 
         if (item.Identifier != "Random")
             _statsText.SetText(GetStatsText(useData));
         else
             _statsText.SetText($"[i:{ItemID.Heart}]??? [i:{ItemID.Star}]???");
+
+        OnSwitchEvents(item);
 
         _itemContainer.RemoveAllChildren();
 
@@ -583,13 +588,47 @@ internal class UIOriginSelection : UIState
 
         item.ApplyArmor(_player);
         item.ApplyAccessories(_player, true);
-        _player.GetModPlayer<PlayerBackgroundPlayer>().SetBackground(useData); //...and sets it.
+        _player.GetModPlayer<PlayerBackgroundPlayer>().SetBackground(useData); // ...and sets it.
 
         foreach (var button in allBGButtons.Where(x => x is UIColoredImageButton))
             (button as UIColoredImageButton)!.SetColor(Color.Gray);
 
-        currentBGButton.SetColor(Color.White); //"Selects" the button visually.
+        currentBGButton.SetColor(Color.White); // "Selects" the button visually.
         return item;
+    }
+
+    private void OnSwitchEvents(PlayerBackgroundData item)
+    {
+        if (item.Identifier == "Mimic")
+        {
+            _mimicButton = new UIImageButton(ModContent.Request<Texture2D>("NewBeginnings/Assets/Textures/UI/CountAsIcon"))
+            {
+                Width = StyleDimension.FromPixels(48),
+                Height = StyleDimension.FromPixels(48),
+                Top = StyleDimension.FromPixels(-24),
+                HAlign = 0.5f,
+                VAlign = 0.5f,
+            };
+
+            _mimicButton.OnLeftClick += (_, _) => Main.MenuUI.SetState(new UICountsAs(_player.GetModPlayer<PlayerBackgroundPlayer>().countAs, () => Main.MenuUI.SetState(this)));
+
+            UIText cloneName = new UIText("Mimicry", 0.9f)
+            {
+                Width = StyleDimension.FromPixels(42),
+                Top = StyleDimension.FromPixels(0),
+                HAlign = 0.5f,
+            };
+
+            _mimicButton.OnMouseOver += (evt, listeningElement) => _itemContainer.Append(cloneName);
+            _mimicButton.OnMouseOut += (evt, listeningElement) => _itemContainer.RemoveChild(cloneName);
+
+            (_descText.Parent.Parent.Parent as UIPanel)!.Append(_mimicButton);
+        }
+        else
+        {
+            _mimicButton?.Remove();
+            _mimicButton = null;
+        }
     }
 
     private static PlayerBackgroundData GetValidRandomOrigin()

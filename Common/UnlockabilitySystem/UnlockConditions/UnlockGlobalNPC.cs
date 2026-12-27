@@ -14,7 +14,7 @@ internal class UnlockGlobalNPC : GlobalNPC
 
         foreach (Player player in Main.ActivePlayers)
         {
-            if (player.GetModPlayer<PlayerBackgroundPlayer>().HasBG())
+            if (player.GetModPlayer<PlayerBackgroundPlayer>().HasAnyBackground())
             {
                 anyBg = true;
                 break;

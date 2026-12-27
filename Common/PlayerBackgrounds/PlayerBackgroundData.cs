@@ -11,7 +11,7 @@ namespace NewBeginnings.Common.PlayerBackgrounds;
 /// </summary>
 internal struct PlayerBackgroundData(string langKey, string identifier, EquipData? equips, MiscData? misc, params (int, int)[] inv)
 {
-    /// <summary>Name of the background, for use in UI and for internal keys.</summary>
+    /// <summary>Name of the background, for use in UI.</summary>
     public LocalizedText Name = Language.GetText(langKey + ".DisplayName");
 
     /// <summary>Key used to get the given asset from <see cref="PlayerBackgroundDatabase.backgroundIcons"/>, and is used as an internal name. 

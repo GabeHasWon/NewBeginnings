@@ -13,7 +13,7 @@ namespace NewBeginnings.Common.PlayerBackgrounds.Containers;
 internal class Inevitable : PlayerBackgroundContainer
 {
     public override string LanguageKey => "Mods.NewBeginnings.Origins.Inevitable";
-    public override MiscData Misc => new(300, 100, -1, ItemID.GoldBroadsword, ItemID.GoldPickaxe, ItemID.GoldAxe, stars: 3);
+    public override MiscData Misc => new(300, 100, -1, ItemID.GoldBroadsword, ItemID.GoldPickaxe, ItemID.GoldAxe, stars: 3, special: Language.GetText(LanguageKey + ".Special"));
     public override EquipData Equip => new(ItemID.GoldHelmet, ItemID.GoldChainmail, ItemID.GoldGreaves);
 
     internal class InevitablePlayer : ModPlayer

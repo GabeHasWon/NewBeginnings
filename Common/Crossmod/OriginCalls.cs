@@ -151,7 +151,7 @@ internal static class OriginCalls
     /// Overloads:<br/>
     /// SetOriginIcon(Asset[Texture2D] asset, string texName)
     /// </summary>
-    private static object SetOriginIcon(object[] objects)
+    private static bool SetOriginIcon(object[] objects)
     {
         if (objects[0] is not Asset<Texture2D> asset)
             return false;
@@ -281,7 +281,16 @@ internal static class OriginCalls
         if (!CastInt(objects[15], out int stars))
             return ThrowOrReturn("objects[15] (stars) is not an int or short!");
 
-        _crossModDatas.Add(new PlayerBackgroundData(name, texName, new EquipData(head, chest, legs, accessories), new MiscData(life, mana, npcType, swordType, pickType, axeType, sortPriority, stars), inventory));
+        if (objects.Length == 16)
+        {
+            _crossModDatas.Add(new PlayerBackgroundData(name, texName, new EquipData(head, chest, legs, accessories), new MiscData(life, mana, npcType, swordType, pickType, axeType, sortPriority, stars), inventory));
+            return true;
+        }
+
+        if (objects[16] is not LocalizedText special)
+            return ThrowOrReturn("objects[16] (special) is not a LocalizedText!");
+
+        _crossModDatas.Add(new PlayerBackgroundData(name, texName, new EquipData(head, chest, legs, accessories), new MiscData(life, mana, npcType, swordType, pickType, axeType, sortPriority, stars, special), inventory));
         return true;
     }
 

@@ -90,6 +90,7 @@ internal static class PlayerBackgroundDatabase
         playerBackgroundDatas.Add(new Lycanthrope());
         playerBackgroundDatas.Add(new Warper());
         playerBackgroundDatas.Add(new Landlord());
+        playerBackgroundDatas.Add(new Mimic());
 
         foreach (var action in OriginCalls._delayedFuncs)
             action();
@@ -145,12 +146,8 @@ internal static class PlayerBackgroundDatabase
     /// <param name="flavour">Description of the background to be shown on the char creation UI.</param>
     /// <param name="equipData">The armor and accessories the player will wear.</param>
     /// <param name="addInvToDesc">Whether the backgrounds inventory and accessories are to be shown in the description.</param>
-    private static void AddNewBG(string langKey, string tex, EquipData? equipData = null, MiscData? miscData = null, params (int type, int stack)[] inv)
-    {
-        langKey = "Mods.NewBeginnings.Origins." + langKey;
-        var data = new PlayerBackgroundData(langKey, tex, equipData, miscData, inv);
-        playerBackgroundDatas.Add(data);
-    }
+    private static void AddNewBG(string langKey, string tex, EquipData? equipData = null, MiscData? miscData = null, params (int type, int stack)[] inv) 
+        => AddNewBG(langKey, tex, equipData, miscData, null, inv);
 
     private static void AddNewBG(string langKey, string tex, EquipData? equipData = null, MiscData? miscData = null, DelegateData? delegateData = null, params (int type, int stack)[] inv)
     {
