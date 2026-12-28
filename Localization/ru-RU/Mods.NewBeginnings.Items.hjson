@@ -1,6 +1,6 @@
 DeprivedLantern: {
-	DisplayName: Брошенный фонарь
-	Tooltip: Постоянно излучает свет при нахождении в инвентаре
+	DisplayName: Фонарь обездоленного
+	Tooltip: Излучает свет, когда находится в инвентаре
 }
 
 DimStar: {
@@ -24,8 +24,8 @@ LumberjackFlannel: {
 }
 
 DeprivedBlade: {
-	DisplayName: Брошенный клинок
-	Tooltip: Этот клинок уже не режет, так как раньше
+	DisplayName: Клинок обездоленного
+	Tooltip: Он уже не режет как прежде
 }
 
 KylieBoomerang: {
@@ -44,6 +44,6 @@ WornSpellbook: {
 }
 
 TrailblazerHelmet: {
-	DisplayName: Шлем Первопроходца
-	Tooltip: «Божественная скорость!»
+	DisplayName: Шлем первопроходца
+	Tooltip: ""
 }
