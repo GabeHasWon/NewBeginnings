@@ -579,12 +579,12 @@ internal class UIOriginSelection : UIState
         else
             _statsText.SetText($"[i:{ItemID.Heart}]??? [i:{ItemID.Star}]???");
 
-        OnSwitchEvents(item);
-
         _itemContainer.RemoveAllChildren();
 
         if (item.Identifier != "Random")
             SetItemList(useData);
+
+        OnSwitchEvents(item);
 
         item.ApplyArmor(_player);
         item.ApplyAccessories(_player, true);
@@ -603,14 +603,14 @@ internal class UIOriginSelection : UIState
         {
             _mimicButton = new UIImageButton(ModContent.Request<Texture2D>("NewBeginnings/Assets/Textures/UI/CountAsIcon"))
             {
-                Width = StyleDimension.FromPixels(48),
-                Height = StyleDimension.FromPixels(48),
-                Top = StyleDimension.FromPixels(-24),
+                Width = StyleDimension.FromPixels(38),
+                Height = StyleDimension.FromPixels(38),
+                Top = StyleDimension.FromPixels(18),
                 HAlign = 0.5f,
-                VAlign = 0.5f,
+                VAlign = 0f,
             };
 
-            _mimicButton.OnLeftClick += (_, _) => Main.MenuUI.SetState(new UICountsAs(_player.GetModPlayer<PlayerBackgroundPlayer>().countAs, () => Main.MenuUI.SetState(this)));
+            _mimicButton.OnLeftClick += (_, _) => Main.MenuUI.SetState(new UICountsAs(_player.GetModPlayer<PlayerBackgroundPlayer>().countAs, _player, () => Main.MenuUI.SetState(this)));
 
             UIText cloneName = new UIText("Mimicry", 0.9f)
             {
@@ -622,7 +622,7 @@ internal class UIOriginSelection : UIState
             _mimicButton.OnMouseOver += (evt, listeningElement) => _itemContainer.Append(cloneName);
             _mimicButton.OnMouseOut += (evt, listeningElement) => _itemContainer.RemoveChild(cloneName);
 
-            (_descText.Parent.Parent.Parent as UIPanel)!.Append(_mimicButton);
+            _itemContainer.Append(_mimicButton);
         }
         else
         {
