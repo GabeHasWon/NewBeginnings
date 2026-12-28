@@ -42,25 +42,25 @@ Alchemist: {
 
 Demoman: {
 	DisplayName: 爆破狂
-	Flavor: 向矿石, 敌人或你自己投掷炸药吧!
+	Flavor: 向矿石、敌人或你自己投掷炸药吧!
 	Description: 以2枚炸药、10枚炸弹和15枚手榴弹开始。
 }
 
 Boomer: {
-	DisplayName: 老登
+	DisplayName: 婴儿潮一代
 	Flavor: 在我们那个年代…
 	Description: 以割草机、太阳镜、烧烤排骨和烤松鼠开始。
 }
 
 Zoomer: {
-	DisplayName: 小登
+	DisplayName: Z世代
 	Flavor: 泰拉瑞亚Reddit今天帖子可太火了，我马上要去刷几波史莱姆了，真的真的！
 	Description: 以护目镜、一部手机和仅40的生命值开始。
 }
 
 Tiger: {
 	DisplayName: 老虎
-	Flavor: 比其他泰拉人凶猛一点点，但没有你想的那么多!
+	Flavor: 比其他泰拉人凶猛一点点，但没有你想的那么多！
 	Description: 以猫耳朵、狐狸尾巴、猛虎攀岩用具和一双利刃手套开始。
 }
 
@@ -84,7 +84,7 @@ Firestarter: {
 
 Pirate: {
 	DisplayName: 海盗
-	Flavor: 是的! 一个真正的海盗知道陆地什么时候能被掠夺，并且他们将会去掠夺！
+	Flavor: 是的！一个真正的海盗知道陆地什么时候能被掠夺，并且他们将会去掠夺！
 	Description: 以眼罩、金戒指、六分仪、生锈的弯刀、小桶和200张帆在沙滩开始。
 }
 
@@ -151,7 +151,7 @@ Druid: {
 Painter: {
 	DisplayName: 画家
 	Flavor: 艺术是一种表达形式，亦是一种生活方式，一个强大的工具 - 并且十分昂贵。
-	Description: 以一把彩弹枪、一个漆铲、一个喷漆器、一个漆刷和一个涂漆滚刷开始。画家会替代向导作为起始NPC， 并且画家所有的商品都有25%的折扣！
+	Description: 以一把彩弹枪、一个漆铲、一个喷漆器、一个漆刷和一个涂漆滚刷开始。画家会替代向导作为起始NPC，并且画家所有的商品都有25%的折扣！
 }
 
 Australian: {
@@ -203,7 +203,7 @@ Alternate: {
 Accursed: {
 	DisplayName: 被诅咒者
 	Flavor: 直接以困难模式开始，祝你好运！
-	// Special: Worlds created by you will start in Hardmode.
+	Special: 由你创建的世界会以困难模式开始。
 	Description:
 		'''
 		以一套金工具和珍珠木盔甲开始、树妖将替代向导作为初始NPC。并且初始将直接进入困难模式。
@@ -238,7 +238,7 @@ Custom: {
 Inevitable: {
 	DisplayName: 蜗牛挑战
 	Flavor: 如果有一只蜗牛追杀你，你干不干？
-	// Special: A snail always follows you, and touching it kills you instantly.
+	Special: 一只蜗牛会永远跟着你，并且与其接触会立即击杀你。
 	Description:
 		'''
 		开局就拥有全套金装备，金工具，300生命值，100魔力值，并增加1点的固定伤害和10%的伤害。
@@ -250,7 +250,7 @@ Inevitable: {
 Lycanthrope: {
 	DisplayName: 狼人
 	Flavor: 古老的诅咒会改变你的形态。月亮在召唤。
-	// Special: You will always be a wolf, and cannot use mounts, grapples or most movement items.
+	Special: 你将永远是一只狼，并且无法使用坐骑、钩爪和大多数移动物品。
 	Description:
 		'''
 		以更高的最大生命值、银工具、一把银阔剑和一个月光护身符……作为一只狼开始。
@@ -259,29 +259,29 @@ Lycanthrope: {
 }
 
 Warper: {
-	// DisplayName: Warper
-	// Flavor: A long-failed science experiment led to a persistent spacial oddity.
-	// Special: You will respawn in a different location every death.
-	/* Description:
+	DisplayName: 扭曲者
+	Flavor: 一项长期失败的科学实验导致了一种持续的空间奇特现象。
+	Special: 你的每次死亡都会重生在不同的位置。
+	Description:
 		'''
-		Starts with all iron tools and some torches.
-		Your spawn point changes every time you respawn.
-		''' */
+		以一整套的铁工具和一些火把开始。
+		你每次重生时都会更改你重生点。
+		'''
 }
 
 Landlord: {
-	// DisplayName: Landlord
-	// Flavor: Raising rent to account for higher dirt prices.
-	// Special: You will be slightly weaker in every way.
-	/* Description:
+	DisplayName: 房东
+	Flavor: 提高租金以应对更高的土块价格。
+	Special: 你在各方面都会更弱一点。
+	Description:
 		'''
-		You start in a garish little box house with your best friend, the Tax Collector.
-		Most stats reduced slightly.
-		''' */
+		你会和你最好的朋友——税收官，以及一座花哨的小盒子房开始。
+		大多数属性小幅度降低。
+		'''
 }
 
 Mimic: {
-	// DisplayName: Mimic
-	// Flavor: Trained by the best fake chests in all of Terraria.
-	// Description: A normal start, but you can select other origin's special effects to mimic...and some torches, just in case.
+	DisplayName: 模仿者
+	Flavor: 由全泰拉瑞亚最好的假宝箱训练。
+	Description: 正常开始，但你可以选择其他出身的特殊效果模仿…以及一些火把，以防万一。
 }
