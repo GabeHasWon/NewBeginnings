@@ -287,5 +287,5 @@ Landlord: {
 Mimic: {
 	// DisplayName: Mimic
 	// Flavor: Trained by the best fake chests in all of Terraria.
-	// Description: A normal start, but you can select other origin's special effects to mimic...and some torches, just in case.
+	// Description: A normal start, but you can select other origin's special effects to mimic...and some torches, just in case. And this is a very, very long description message because we must not have incorrectly placed mimic buttons based on length; no, that would belie the error within us all, and more importantly...
 }
