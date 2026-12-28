@@ -93,7 +93,7 @@ Search: 搜索
 Loading: （正在加载物品）
 
 Mimicry: {
-	// Title: Origin Mimicry
-	// Description: Each origin's special functionality will be added to the player.
-	// Name: Mimic
+	Title: 出身模仿
+	Description: 每个出身的特殊功能将被添加到玩家身上。
+	Name: 模仿
 }
