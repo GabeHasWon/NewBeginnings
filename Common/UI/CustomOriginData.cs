@@ -7,6 +7,9 @@ public readonly record struct ItemPair(int Id, int Stack);
 
 internal class CustomOriginData
 {
+    /// <summary>
+    /// Defines a <see cref="CustomOriginData"/> without any items but with the correctly-sized arrays for each.
+    /// </summary>
     public static CustomOriginData Empty => 
         new(
             [EmptyPair, EmptyPair, EmptyPair, EmptyPair, EmptyPair, EmptyPair, EmptyPair, EmptyPair, EmptyPair, EmptyPair], 

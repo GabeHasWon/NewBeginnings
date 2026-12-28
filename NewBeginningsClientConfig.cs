@@ -9,7 +9,7 @@ internal class NewBeginningsClientConfig : ModConfig
 {
     public override ConfigScope Mode => ConfigScope.ClientSide;
 
-    [DefaultValue(300f)]
+    [DefaultValue(200f)]
     [Range(0f, 1600f)]
     public float MrPlaguesButtonOffsetY { get; set; }
 

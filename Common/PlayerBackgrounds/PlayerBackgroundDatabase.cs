@@ -85,9 +85,12 @@ internal static class PlayerBackgroundDatabase
         AddNewBG("Alternate", "Alternate", null, new MiscData(sword: ItemID.TinShortsword, pick: ItemID.TinPickaxe, axe: ItemID.TinAxe), new DelegateData(() => UnlockabilitySystem.UnlockSaveData.Unlocked("Beginner")));
 
         playerBackgroundDatas.Add(new Accursed());
-        playerBackgroundDatas.Add(new ReallyConfused());
+        // playerBackgroundDatas.Add(new ReallyConfused()); - This origin sucks
         playerBackgroundDatas.Add(new Inevitable());
         playerBackgroundDatas.Add(new Lycanthrope());
+        playerBackgroundDatas.Add(new Warper());
+        playerBackgroundDatas.Add(new Landlord());
+        playerBackgroundDatas.Add(new Mimic());
 
         foreach (var action in OriginCalls._delayedFuncs)
             action();
@@ -143,12 +146,8 @@ internal static class PlayerBackgroundDatabase
     /// <param name="flavour">Description of the background to be shown on the char creation UI.</param>
     /// <param name="equipData">The armor and accessories the player will wear.</param>
     /// <param name="addInvToDesc">Whether the backgrounds inventory and accessories are to be shown in the description.</param>
-    private static void AddNewBG(string langKey, string tex, EquipData? equipData = null, MiscData? miscData = null, params (int type, int stack)[] inv)
-    {
-        langKey = "Mods.NewBeginnings.Origins." + langKey;
-        var data = new PlayerBackgroundData(langKey, tex, equipData, miscData, inv);
-        playerBackgroundDatas.Add(data);
-    }
+    private static void AddNewBG(string langKey, string tex, EquipData? equipData = null, MiscData? miscData = null, params (int type, int stack)[] inv) 
+        => AddNewBG(langKey, tex, equipData, miscData, null, inv);
 
     private static void AddNewBG(string langKey, string tex, EquipData? equipData = null, MiscData? miscData = null, DelegateData? delegateData = null, params (int type, int stack)[] inv)
     {

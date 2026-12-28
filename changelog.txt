@@ -1,2 +1,16 @@
-1.2.1.10
-- Fixed manually set spawns (such as Beds) not being respected by origins with custom spawns in multiplayer
+1.2.2 - New Year's New Beginnings
+-- Additions --
+- Added the Warper, which has a random spawn every time they die
+- Added the Landlord, which spawns in a terrible hut and has reduced stats alongside the Tax Collector
+- Added the Mimic, which is normal but can copy the abilities of as many other origins as desired
+- Allowed the Custom origin to use the Mimic's copy functionality
+- Added descriptions to all of our in-house special abilities (such as Lycanthrope)
+- Added cross-mod Mod.Call support to add your own Mimic-able functionalities (and their descriptions)
+- Added support for Dragon Ball Terraria Another Day - the New Beginnings menu is now accessible through their custom Character Creation screen
+
+-- Fixes/Changes --
+- Stopped the Really Confused origin from being accessed, as it was (ironically) confusing to players and underwhelming
+- Fixed incorrect documentation on the MakeMiscData Mod.Call
+- Updated the name for the internal method PlayerBackgroundPlayer.HasBG() to PlayerBackgroundPlayer.HasAnyBackground()
+- Added a panel behind the cross-mod "Open New Beginning's Menu" text for clarity
+- Moved the above text up slightly by default, which should fit most UI better

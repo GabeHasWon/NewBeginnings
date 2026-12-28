@@ -207,6 +207,7 @@ Alternate: {
 Accursed: {
 	DisplayName: Проклятый
 	Flavor: Начинает с уже активированным хардмодом. Удачи!
+	// Special: Worlds created by you will start in Hardmode.
 	Description:
 		'''
 		Начинает с золотыми инструментами, дриадой вместо гида и полным комплектом брони из жемчужного дерева в хардмоде.
@@ -241,6 +242,7 @@ Custom: {
 Inevitable: {
 	DisplayName: Обречённый
 	Flavor: Проклят на вечное бегство.
+	// Special: A snail always follows you, and touching it kills you instantly.
 	Description:
 		'''
 		Начинает с полным золотым снаряжением, 300 единицами здоровья, 100 единицами маны, а также увеличением всего урона на 1 ед. и ещё 10%
@@ -252,9 +254,38 @@ Inevitable: {
 Lycanthrope: {
 	DisplayName: Ликантроп
 	Flavor: Древнее проклятие изменило ваш облик. Луна зовёт.
+	// Special: You will always be a wolf, and cannot use mounts, grapples or most movement items.
 	Description:
 		'''
 		Начинает со 150 единицами здоровья, серебряными инструментами, серебряным мечом и амулетом луны... в форме волка.
 		Вы не можете вернуться в обычную форму, а также использовать маунтов, крюки и большинство аксессуаров для передвижения (ботинки, крылья и т.п.).
 		'''
+}
+
+Warper: {
+	// DisplayName: Warper
+	// Flavor: A long-failed science experiment led to a persistent spacial oddity.
+	// Special: You will respawn in a different location every death.
+	/* Description:
+		'''
+		Starts with all iron tools and some torches.
+		Your spawn point changes every time you respawn.
+		''' */
+}
+
+Landlord: {
+	// DisplayName: Landlord
+	// Flavor: Raising rent to account for higher dirt prices.
+	// Special: You will be slightly weaker in every way.
+	/* Description:
+		'''
+		You start in a garish little box house with your best friend, the Tax Collector.
+		Most stats reduced slightly.
+		''' */
+}
+
+Mimic: {
+	// DisplayName: Mimic
+	// Flavor: Trained by the best fake chests in all of Terraria.
+	// Description: A normal start, but you can select other origin's special effects to mimic...and some torches, just in case.
 }

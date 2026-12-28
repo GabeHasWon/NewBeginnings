@@ -15,14 +15,17 @@ using Terraria.ModLoader.IO;
 
 namespace NewBeginnings.Common.PlayerBackgrounds;
 
+#nullable enable
+
 /// <summary>Handles player-related background functions (i.e. inventory).</summary>
 internal class PlayerBackgroundPlayer : ModPlayer
 {
     public PlayerBackgroundData BackgroundData = new();
-    public CustomOriginData CustomOriginData = null;
+    public CustomOriginData? CustomOriginData = null;
 
     private readonly Dictionary<Guid, Point16> _originSpawns = [];
 
+    internal HashSet<string> countAs = [];
     internal string bgName = "";
 
     public void SetBackground(PlayerBackgroundData data)
@@ -35,6 +38,7 @@ internal class PlayerBackgroundPlayer : ModPlayer
     public override void SaveData(TagCompound tag)
     {
         tag.Add("bgName", bgName);
+        tag.Add("countAs", countAs.ToArray());
 
         if (CustomOriginData is not null && bgName == "Custom")
         {
@@ -60,6 +64,8 @@ internal class PlayerBackgroundPlayer : ModPlayer
     public override void LoadData(TagCompound tag)
     {
         bgName = tag.GetString("bgName");
+        countAs = [.. tag.Get<string[]>("countAs")];
+        
         CustomOriginData = null;
 
         if (bgName == "Custom" && tag.TryGet<TagCompound>("customData", out var data))
@@ -108,8 +114,12 @@ internal class PlayerBackgroundPlayer : ModPlayer
         packet.Send();
     }
 
-    public bool HasBG() => bgName is not null and not "";
-    public bool HasBG(string name) => HasBG() && bgName == name;
+    public bool HasAnyBackground() => bgName is not null and not "";
+
+    /// <summary>
+    /// If the player has the given origin, or counts as the origin.
+    /// </summary>
+    public bool HasBG(string name) => bgName == name || countAs.Contains(name);
 
     /// <summary>
     /// Sets the world spawn for the current world GUID. This should not run in subworlds.
@@ -156,7 +166,7 @@ internal class PlayerBackgroundPlayer : ModPlayer
         health = StatModifier.Default;
         mana = StatModifier.Default;
 
-        if (HasBG()) //This adjusts health to be according to the origin.
+        if (HasAnyBackground()) //This adjusts health to be according to the origin.
         {
             int maxLife = BackgroundData.Misc.MaxLife;
             var scaling = ModContent.GetInstance<NewBeginningsConfig>().HealthScaling;

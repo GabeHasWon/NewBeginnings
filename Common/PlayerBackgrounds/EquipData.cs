@@ -1,5 +1,8 @@
 ﻿namespace NewBeginnings.Common.PlayerBackgrounds;
 
+/// <summary>
+/// Struct that contains the armor and accessories of the player.
+/// </summary>
 internal struct EquipData(int head = 0, int body = 0, int legs = 0, params int[] acc)
 {
     public int Head = head;

@@ -203,6 +203,7 @@ Alternate: {
 Accursed: {
 	DisplayName: Accursed
 	Flavor: Starts with hardmode already enabled. Good luck!
+	Special: Worlds created by you will start in Hardmode.
 	Description:
 		'''
 		Starts with gold tools, the Dryad instead of the Guide, and pearlwood armor - in Hardmode.
@@ -237,6 +238,7 @@ Custom: {
 Inevitable: {
 	DisplayName: Inevitable
 	Flavor: Cursed to escar-go away, forever.
+	Special: A snail always follows you, and touching it kills you instantly.
 	Description:
 		'''
 		Starts with full gold equipment, gold armor, 300 health, 100 mana, +1 all flat damage and +10% all damage.
@@ -248,9 +250,38 @@ Inevitable: {
 Lycanthrope: {
 	DisplayName: Lycanthrope
 	Flavor: An ancient curse changes your form. The moon calls.
+	Special: You will always be a wolf, and cannot use mounts, grapples or most movement items.
 	Description:
 		'''
 		Starts with higher max health, silver tools, a Silver Broadsword, a Moon Charm...as a wolf.
 		You cannot use mounts, grapples, most movement items (such as wings, boots) or un-transform.
 		'''
+}
+
+Warper: {
+	DisplayName: Warper
+	Flavor: A long-failed science experiment led to a persistent spacial oddity.
+	Special: You will respawn in a different location every death.
+	Description:
+		'''
+		Starts with all iron tools and some torches.
+		Your spawn point changes every time you respawn.
+		'''
+}
+
+Landlord: {
+	DisplayName: Landlord
+	Flavor: Raising rent to account for higher dirt prices.
+	Special: You will be slightly weaker in every way.
+	Description:
+		'''
+		You start in a garish little box house with your best friend, the Tax Collector.
+		Most stats reduced slightly.
+		'''
+}
+
+Mimic: {
+	DisplayName: Mimic
+	Flavor: Trained by the best fake chests in all of Terraria.
+	Description: A normal start, but you can select other origin's special effects to mimic...and some torches, just in case.
 }

@@ -3,6 +3,7 @@ using System;
 using System.Collections.Generic;
 using Terraria;
 using Terraria.DataStructures;
+using Terraria.Localization;
 using Terraria.WorldBuilding;
 
 namespace NewBeginnings.Common.Crossmod;
@@ -50,32 +51,39 @@ internal class StructBuilders
             return new MiscData(life, mana, npcType);
 
         if (!OriginCalls.CastInt(objects[3], out int swordType))
-            return OriginCalls.ThrowOrReturn("objects[2] (swordType) is not an int!");
+            return OriginCalls.ThrowOrReturn("objects[3] (swordType) is not an int!");
 
         if (objects.Length == 4)
             return new MiscData(life, mana, npcType, swordType);
 
         if (!OriginCalls.CastInt(objects[4], out int pickType))
-            return OriginCalls.ThrowOrReturn("objects[2] (pickType) is not an int!");
+            return OriginCalls.ThrowOrReturn("objects[4] (pickType) is not an int!");
 
         if (objects.Length == 5)
             return new MiscData(life, mana, npcType, swordType, pickType);
 
         if (!OriginCalls.CastInt(objects[5], out int axeType))
-            return OriginCalls.ThrowOrReturn("objects[2] (axeType) is not an int!");
+            return OriginCalls.ThrowOrReturn("objects[5] (axeType) is not an int!");
 
         if (objects.Length == 6)
             return new MiscData(life, mana, npcType, swordType, pickType, axeType);
 
         if (!OriginCalls.CastInt(objects[6], out int sortPriority))
-            return OriginCalls.ThrowOrReturn("objects[2] (sortPriority) is not an int!");
+            return OriginCalls.ThrowOrReturn("objects[6] (sortPriority) is not an int!");
 
         if (objects.Length == 6)
             return new MiscData(life, mana, npcType, swordType, pickType, axeType);
 
         if (!OriginCalls.CastInt(objects[7], out int stars))
-            return OriginCalls.ThrowOrReturn("objects[2] (stars) is not an int!");
-        return new MiscData(life, mana, npcType, swordType, pickType, axeType, sortPriority, stars);
+            return OriginCalls.ThrowOrReturn("objects[7] (stars) is not an int!");
+
+        if (objects.Length == 7)
+            return new MiscData(life, mana, npcType, swordType, pickType, axeType, sortPriority, stars);
+
+        if (objects[8] is not LocalizedText special)
+            return OriginCalls.ThrowOrReturn("objects[8] (special) is not a LocalizedText!");
+
+        return new MiscData(life, mana, npcType, swordType, pickType, axeType, sortPriority, stars, special);
     }
 
     internal static object MakeDelegateData(object[] objects)

@@ -1,6 +1,5 @@
 ﻿using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
-using System;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria;
@@ -14,7 +13,7 @@ namespace NewBeginnings.Common.Prim
 			if (points.Count <= 1)
 				return;
 
-			var _points = points.ToArray().Reverse().ToList();
+			var _points = Enumerable.Reverse(points.ToArray()).ToList();
 
 			Effect effect = EffectLoader._effect;
 			var device = Main.instance.GraphicsDevice;
