@@ -207,7 +207,7 @@ Alternate: {
 Accursed: {
 	DisplayName: Проклятый
 	Flavor: Начинает с уже активированным хардмодом. Удачи!
-	// Special: Worlds created by you will start in Hardmode.
+	Special: Создаваемые миры будут сразу в хардмоде.
 	Description:
 		'''
 		Начинает с золотыми инструментами, дриадой вместо гида и полным комплектом брони из жемчужного дерева в хардмоде.
@@ -242,7 +242,7 @@ Custom: {
 Inevitable: {
 	DisplayName: Обречённый
 	Flavor: Проклят на вечное бегство.
-	// Special: A snail always follows you, and touching it kills you instantly.
+	Special: За вами всегда будет следовать улитка, которая убьёт вас, если догонит.
 	Description:
 		'''
 		Начинает с полным золотым снаряжением, 300 единицами здоровья, 100 единицами маны, а также увеличением всего урона на 1 ед. и ещё 10%
@@ -254,7 +254,7 @@ Inevitable: {
 Lycanthrope: {
 	DisplayName: Ликантроп
 	Flavor: Древнее проклятие изменило ваш облик. Луна зовёт.
-	// Special: You will always be a wolf, and cannot use mounts, grapples or most movement items.
+	Special: Вы всегда будете волком, и не сможете использовать большинство предметов, связанных с передвижением.
 	Description:
 		'''
 		Начинает со 150 единицами здоровья, серебряными инструментами, серебряным мечом и амулетом луны... в форме волка.
@@ -263,29 +263,29 @@ Lycanthrope: {
 }
 
 Warper: {
-	// DisplayName: Warper
-	// Flavor: A long-failed science experiment led to a persistent spacial oddity.
-	// Special: You will respawn in a different location every death.
-	/* Description:
+	DisplayName: Искажённый
+	Flavor: Некогда провалившийся эксперимент вызывает пространственные аномалии по сей день.
+	Special: При смерти, вы всегда будете возрождаться в новом месте.
+	Description:
 		'''
-		Starts with all iron tools and some torches.
-		Your spawn point changes every time you respawn.
-		''' */
+		Начинает со всеми железными инструментами и небольшим количеством факелов.
+		Точка вашего появления будет меняться при каждом возрождении.
+		'''
 }
 
 Landlord: {
-	// DisplayName: Landlord
-	// Flavor: Raising rent to account for higher dirt prices.
-	// Special: You will be slightly weaker in every way.
-	/* Description:
+	DisplayName: Домовладелец
+	Flavor: Льготной ипотеки больше не будет.
+	Special: Ваши характеристики будут снижены.
+	Description:
 		'''
-		You start in a garish little box house with your best friend, the Tax Collector.
-		Most stats reduced slightly.
-		''' */
+		Начинает в убогом доме-коробке вместе со своим лучшим другом — сборщиком налогов.
+		Большинство характеристик немного снижено.
+		'''
 }
 
 Mimic: {
-	// DisplayName: Mimic
-	// Flavor: Trained by the best fake chests in all of Terraria.
-	// Description: A normal start, but you can select other origin's special effects to mimic...and some torches, just in case.
+	DisplayName: Мимик
+	Flavor: Выращен лучшими подражателями сундуков всея Террарии.
+	Description: Вы можете выбрать особые эффекты других происхождений, которые хотите мимикрировать... На всякий случай, начинает с небольшим количеством факелов.
 }
