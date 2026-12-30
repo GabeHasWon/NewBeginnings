@@ -93,7 +93,7 @@ Search: Поиск
 Loading: (Загрузка...)
 
 Mimicry: {
-	// Title: Origin Mimicry
-	// Description: Each origin's special functionality will be added to the player.
-	// Name: Mimic
+	Title: Мимикрация происхождения
+	Description: Персонаж получит особые эффекты всех следующих происхождений.
+	Name: Мимикрация
 }
