@@ -61,8 +61,10 @@ Configs: {
 			Label: 兼容按钮垂直偏移
 			Tooltip:
 				'''
-				当使用Mr Plague's Custom Races或One Piece模组时，此值将是“点击我”对话框相对于屏幕中心的偏移量。
+				当使用Mr Plague's Custom Races或Dragon Ball Terraria Another Road或One Piece Mod模组时，
+				此值将是“点击我”对话框相对于屏幕中心的偏移量。
 				默认值为300，并以屏幕中心和底部为上限。
+				这可用于任何UI阻止点击此文本的情况。
 				'''
 		}
 
