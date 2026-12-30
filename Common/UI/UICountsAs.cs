@@ -6,6 +6,7 @@ using System.Collections.Generic;
 using Terraria;
 using Terraria.GameContent;
 using Terraria.GameContent.UI.Elements;
+using Terraria.Localization;
 using Terraria.ModLoader.UI;
 using Terraria.ModLoader.UI.Elements;
 using Terraria.UI;
@@ -19,14 +20,16 @@ internal class UICountsAs : UIState
 {
     private readonly HashSet<string> CountsAsCollection;
     private readonly Action OnReturn;
+    private readonly Player Player;
 
     private string? _hoverName = null;
     private string? _hover = null;
 
-    public UICountsAs(HashSet<string> countsAsCollection, Action onReturn)
+    public UICountsAs(HashSet<string> countsAsCollection, Player player, Action onReturn)
     {
         CountsAsCollection = countsAsCollection;
         OnReturn = onReturn;
+        Player = player;
 
         Setup();
     }
@@ -60,7 +63,9 @@ internal class UICountsAs : UIState
         };
         Append(panel);
 
-        var back = new UIButton<string>("Back", 0.7f, true)
+        UIOriginSelection.AddCharacterPreview(panel, Player);
+
+        var back = new UIButton<string>(Language.GetTextValue("UI.Back"), 0.7f, true)
         {
             Width = StyleDimension.FromPixels(100),
             Height = StyleDimension.FromPixels(60),
@@ -90,25 +95,6 @@ internal class UICountsAs : UIState
 
         PopulateList(grid, false);
 
-        //var nonSpecialGridPanel = new UIPanel()
-        //{
-        //    Width = StyleDimension.FromPixelsAndPercent(-28, 1),
-        //    Height = StyleDimension.FromPixelsAndPercent(-TopHeight / 2, 0.5f),
-        //    VAlign = 1,
-        //    Top = StyleDimension.FromPixelsAndPercent(TopHeight / 2, -0.5f)
-        //};
-
-        //panel.Append(nonSpecialGridPanel);
-
-        //var nonSpecialGrid = new UIGrid()
-        //{
-        //    Width = StyleDimension.Fill,
-        //    Height = StyleDimension.Fill,
-        //};
-        //nonSpecialGridPanel.Append(nonSpecialGrid);
-
-        //PopulateList(nonSpecialGrid, false);
-
         var scroll = new UIScrollbar()
         {
             Width = StyleDimension.FromPixels(20),
@@ -119,19 +105,12 @@ internal class UICountsAs : UIState
         grid.SetScrollbar(scroll);
         panel.Append(scroll);
 
-        panel.Append(new UIText("Origin Mimicry", 0.8f, true) { HAlign = 0.5f });
-
-        panel.Append(new UIText("Each origin's special functionality will be added to the player.") 
+        panel.Append(new UIText(Language.GetText("Mods.NewBeginnings.UI.Mimicry.Title"), 0.8f, true) { HAlign = 0.5f });
+        panel.Append(new UIText(Language.GetText("Mods.NewBeginnings.UI.Mimicry.Description")) 
         { 
             HAlign = 0.5f, 
             Top = StyleDimension.FromPixels(44) 
         });
-
-        //panel.Append(new UIText("Grayed out origins may not have any effects.") 
-        //{ 
-        //    HAlign = 0.5f, 
-        //    Top = StyleDimension.FromPixels(70) 
-        //});
     }
 
     private void PopulateList(UIGrid grid, bool hasSpecial)

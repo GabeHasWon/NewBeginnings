@@ -8,6 +8,7 @@ using System.Linq;
 using Terraria;
 using Terraria.GameContent.UI.Elements;
 using Terraria.ID;
+using Terraria.Initializers;
 using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.ModLoader.UI;
@@ -177,13 +178,15 @@ internal class UICustomOrigin : UIState
 
         var button = new UIImageButton(ModContent.Request<Texture2D>("NewBeginnings/Assets/Textures/UI/CountAsIcon"))
         {
-            Width = StyleDimension.FromPixels(48),
-            Height = StyleDimension.FromPixels(48),
-            Left = StyleDimension.FromPixels(584),
+            Width = StyleDimension.FromPixels(38),
+            Height = StyleDimension.FromPixels(38),
+            Left = StyleDimension.FromPixels(590),
+            Top = StyleDimension.FromPixels(-4),
             VAlign = 1f,
         };
 
-        button.OnLeftClick += (_, _) => Main.MenuUI.SetState(new UICountsAs(_player.GetModPlayer<PlayerBackgroundPlayer>().countAs, () => Main.MenuUI.SetState(this)));
+        button.OnLeftClick += (_, _) => Main.MenuUI.SetState(new UICountsAs(_player.GetModPlayer<PlayerBackgroundPlayer>().countAs, _player, () => Main.MenuUI.SetState(this)));
+        button.Append(new UIText(Language.GetText("Mods.NewBeginnings.UI.Mimicry.Name")) { VAlign = 0, HAlign = 0.5f, Top = StyleDimension.FromPixels(-22) });
 
         panel.Append(button);
 
