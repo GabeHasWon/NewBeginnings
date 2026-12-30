@@ -1,25 +1,25 @@
 Beginner: {
 	DisplayName: Новичок
 	Description: Используйте своё первое происхождение.
-	Rewards: Открывает происхождение: [c/A7B5BC:Альтернатив].
+	Rewards: Открывает происхождение [c/A7B5BC:«{$Origins.Alternate.DisplayName}»].
 }
 
 Accursed: {
 	DisplayName: Проклятый
-	Description: Победить Стену Плоти, используя любое происхождение.
-	Rewards: Открывает происхождение: [c/832C2E:Обречённый].
+	Description: Одолейте Стену плоти, используя любое происхождение.
+	Rewards: Открывает происхождение [c/832C2E:«{$Origins.Accursed.DisplayName}»].
 }
 
 Renewed: {
 	DisplayName: Обновлённый
-	Description: Победить Лунного лорда.
-	Rewards: Открывает происхождение: [c/4D7B77:Пользовательский].
+	Description: Одолейте Лунного лорда.
+	Rewards: Открывает происхождение [c/4D7B77:«{$Origins.Custom.DisplayName}»].
 }
 
 Terrarian: {
 	DisplayName: Террариец
-	Description: Победить Лунного лорда, используя любое происхождение.
-	Rewards: Полностью снимает ограничения с происхождения: [c/4D7B77:Пользовательский].
+	Description: Одолейте Лунного лорда, используя любое происхождение.
+	Rewards: Снимает ограничения с происхождения [c/4D7B77:«{$Origins.Custom.DisplayName}»].
 }
 
-UnlockText: Открыто происхождение: [c/CFC553:{0}]!
+UnlockText: Открыто происхождение [c/CFC553:«{0}»]!
