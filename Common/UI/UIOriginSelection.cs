@@ -612,7 +612,7 @@ internal class UIOriginSelection : UIState
 
             _mimicButton.OnLeftClick += (_, _) => Main.MenuUI.SetState(new UICountsAs(_player.GetModPlayer<PlayerBackgroundPlayer>().countAs, _player, () => Main.MenuUI.SetState(this)));
 
-            UIText cloneName = new UIText("Mimicry", 0.9f)
+            UIText cloneName = new UIText(Language.GetText("Mods.NewBeginnings.UI.Mimicry.Name"), 0.9f)
             {
                 Width = StyleDimension.FromPixels(42),
                 Top = StyleDimension.FromPixels(0),
