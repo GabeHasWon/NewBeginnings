@@ -13,7 +13,7 @@ internal class Warper : PlayerBackgroundContainer
     {
         public override void OnRespawn()
         {
-            if (SubworldTooling.InSubworld)
+            if (SubworldTooling.InSubworld || !Player.GetModPlayer<PlayerBackgroundPlayer>().HasBG("Warper"))
                 return;
 
             Point16 pos = GetWarperSpawn();

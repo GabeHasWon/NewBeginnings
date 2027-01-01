@@ -7,10 +7,11 @@
 - Added descriptions to all of our in-house special abilities (such as Lycanthrope)
 - Added cross-mod Mod.Call support to add your own Mimic-able functionalities (and their descriptions)
 - Added support for Dragon Ball Terraria Another Day - the New Beginnings menu is now accessible through their custom Character Creation screen
+- Includes Russian and Chinese localization
 
 -- Fixes/Changes --
 - Stopped the Really Confused origin from being accessed, as it was (ironically) confusing to players and underwhelming
-- Fixed incorrect documentation on the MakeMiscData Mod.Call
+- Fixed incorrect documentation & minor functionality on the MakeMiscData Mod.Call
 - Updated the name for the internal method PlayerBackgroundPlayer.HasBG() to PlayerBackgroundPlayer.HasAnyBackground()
 - Added a panel behind the cross-mod "Open New Beginning's Menu" text for clarity
 - Moved the above text up slightly by default, which should fit most UI better

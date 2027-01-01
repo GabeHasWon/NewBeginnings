@@ -71,13 +71,13 @@ internal class StructBuilders
         if (!OriginCalls.CastInt(objects[6], out int sortPriority))
             return OriginCalls.ThrowOrReturn("objects[6] (sortPriority) is not an int!");
 
-        if (objects.Length == 6)
+        if (objects.Length == 7)
             return new MiscData(life, mana, npcType, swordType, pickType, axeType);
 
         if (!OriginCalls.CastInt(objects[7], out int stars))
             return OriginCalls.ThrowOrReturn("objects[7] (stars) is not an int!");
 
-        if (objects.Length == 7)
+        if (objects.Length == 8)
             return new MiscData(life, mana, npcType, swordType, pickType, axeType, sortPriority, stars);
 
         if (objects[8] is not LocalizedText special)
