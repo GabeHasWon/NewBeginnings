@@ -93,7 +93,7 @@ Search: Buscar
 Loading: (Cargando objetos)
 
 Mimicry: {
-	// Title: Origin Mimicry
-	// Description: Each origin's special functionality will be added to the player.
-	// Name: Mimic
+	Title: Mímico de origen
+	Description: Se añadirá al jugador la funcionalidad especial de cada origen.
+	Name: Mimético
 }
