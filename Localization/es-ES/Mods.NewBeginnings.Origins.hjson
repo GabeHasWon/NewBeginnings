@@ -203,7 +203,7 @@ Alternate: {
 Accursed: {
 	DisplayName: Maldito
 	Flavor: Empiezas con el modo difícil activado. ¡Buena suerte!
-	// Special: Worlds created by you will start in Hardmode.
+	Special: Los mundos que crees comenzarán en el modo difícil.
 	Description:
 		'''
 		Empiezas con herramientas de oro, la Dríada en lugar del Guía y una armadura de madera perlada, en modo difícil.
@@ -250,7 +250,7 @@ Inevitable: {
 Lycanthrope: {
 	DisplayName: Licántropo
 	Flavor: Una maldición ancestral cambia tu forma. La luna te llama.
-	// Special: You will always be a wolf, and cannot use mounts, grapples or most movement items.
+	Special: Siempre serás un lobo y no podrás usar monturas, ganchos ni la mayoría de objetos de movimiento.
 	Description:
 		'''
 		Empiezas con más vida máxima, herramientas de plata, una espada ancha de plata y un amuleto de luna... como lobo.
@@ -259,29 +259,29 @@ Lycanthrope: {
 }
 
 Warper: {
-	// DisplayName: Warper
-	// Flavor: A long-failed science experiment led to a persistent spacial oddity.
-	// Special: You will respawn in a different location every death.
-	/* Description:
+	DisplayName: Curvador
+	Flavor: Un experimento científico fallido hace tiempo provocó una anomalía espacial persistente.
+	Special: Reaparecerás en una ubicación distinta cada vez que mueras.
+	Description:
 		'''
-		Starts with all iron tools and some torches.
-		Your spawn point changes every time you respawn.
-		''' */
+		Comienzas con todas las herramientas de hierro y algunas antorchas.
+		Tu punto de aparición cambia cada vez que reapareces.
+		'''
 }
 
 Landlord: {
-	// DisplayName: Landlord
-	// Flavor: Raising rent to account for higher dirt prices.
-	// Special: You will be slightly weaker in every way.
-	/* Description:
+	DisplayName: Casero
+	Flavor: Subiendo el alquiler para compensar el aumento en el precio de la tierra.
+	Special: Serás ligeramente más débil en todos los sentidos.
+	Description:
 		'''
-		You start in a garish little box house with your best friend, the Tax Collector.
-		Most stats reduced slightly.
-		''' */
+		Comienzas en una pequeña casa caja hortera junto a tu mejor amigo, el Recaudador de Impuestos.
+		La mayoría de estadísticas se reducen ligeramente.
+		'''
 }
 
 Mimic: {
-	// DisplayName: Mimic
-	// Flavor: Trained by the best fake chests in all of Terraria.
-	// Description: A normal start, but you can select other origin's special effects to mimic...and some torches, just in case.
+	DisplayName: Mímico
+	Flavor: Entrenado por los mejores cofres falsos de todo Terraria.
+	Description: Un comienzo normal, pero puedes seleccionar los efectos especiales de otros orígenes para imitarlos... y algunas antorchas, por si acaso.
 }
